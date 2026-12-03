@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ztsroofing.com/sitemap.xml
